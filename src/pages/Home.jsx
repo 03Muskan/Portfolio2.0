@@ -146,7 +146,7 @@ function Home({ projects, deleteProject, addProject, isAdmin, resumeUrl, onUploa
   return (
     <div ref={containerRef} style={{ overflowX: "hidden" }}>
       {/* HERO SECTION */}
-      <section id="hero-section" className="hero-section" style={{ position: "relative", minHeight: "100vh", backgroundColor: "var(--black-bg)", display: "flex", alignItems: "center" }}>
+      <section id="hero-section" className="hero-section" style={{ position: "relative", minHeight: "100vh", backgroundImage: "linear-gradient(rgba(5, 5, 5, 0.7), rgba(5, 5, 5, 0.9)), url('/tech_bg.png')", backgroundSize: "cover", backgroundPosition: "center", backgroundAttachment: "fixed", display: "flex", alignItems: "center" }}>
         
         {/* Background that reveals itself through mask */}
         <div className="masked-img" style={{
@@ -204,7 +204,7 @@ function Home({ projects, deleteProject, addProject, isAdmin, resumeUrl, onUploa
           </div>
           <div className="hero-image mt-5 mt-md-0 d-md-block will-fade" id="hero-image">
             <div id="profile-pic" className="profile-frame overflow-hidden d-flex justify-content-center align-items-center" style={{ width: "350px", height: "350px", border: "2px solid var(--blue-primary)", boxShadow: "0 0 30px rgba(64,145,108,0.3)" }}>
-              <img src="/formal_pic.jpeg" alt="Muskan Profile" className="img-fluid w-100 h-100" style={{ objectFit: "cover" }} />
+              <img src="/images/pic.jpg" alt="Muskan Profile" className="img-fluid w-100 h-100" style={{ objectFit: "cover" }} />
             </div>
           </div>
         </div>
@@ -252,7 +252,7 @@ function Home({ projects, deleteProject, addProject, isAdmin, resumeUrl, onUploa
       <section id="projects-section" className="projects-section" style={{ zIndex: 30, padding: 0 }}>
         
         {/* Pinned Mask Background Phase */}
-        <div id="projects-mask-trigger" style={{ height: "100vh", position: "relative", backgroundColor: "var(--black-card)", overflow: "hidden" }}>
+        <div id="projects-mask-trigger" style={{ height: "100vh", position: "relative", backgroundImage: "linear-gradient(rgba(5, 5, 5, 0.7), rgba(5, 5, 5, 0.9)), url('/tech_bg.png')", backgroundSize: "cover", backgroundPosition: "center", backgroundAttachment: "fixed", overflow: "hidden" }}>
           <div className="projects-mask-bg" style={{
             position: "absolute",
             top: 0,

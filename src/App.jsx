@@ -34,20 +34,8 @@ function App() {
     };
   }, []);
   const [isAdmin, setIsAdmin] = useState(false);
-  const [resumeUrl, setResumeUrl] = useState(() => {
-    return localStorage.getItem("portfolioResume") || "/Muskan-Sahu-Resume.pdf";
-  });
-  const [projects, setProjects] = useState(() => {
-    const saved = localStorage.getItem("portfolioProjects");
-    if (saved) {
-      return JSON.parse(saved);
-    }
-    return defaultProjects;
-  });
-
-  useEffect(() => {
-    localStorage.setItem("portfolioProjects", JSON.stringify(projects));
-  }, [projects]);
+  const [resumeUrl, setResumeUrl] = useState("/resume/muskan_mern.pdf");
+  const [projects, setProjects] = useState(defaultProjects);
 
   const handleUploadResume = (fileUrl) => {
     setResumeUrl(fileUrl);
